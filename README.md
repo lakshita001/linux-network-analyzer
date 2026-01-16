@@ -1,5 +1,11 @@
 # Linux Network Performance & Attack Impact Analyzer
 
+## Author
+**Lakshita sharma && Mukesh kumar**
+
+## Description
+This project analyzes Linux network performance under normal and high traffic conditions  # Linux Network Performance & Attack Impact Analyzer
+
 ## Description
 This project analyzes Linux network performance under normal and high traffic conditions.
 

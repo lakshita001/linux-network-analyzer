@@ -1,3 +1,6 @@
+# Project: Linux Network Performance & Attack Impact Analyzer
+# Author: Lakshita sharma &&  Mukesh kumar
+# Description: Monitors network performance and analyzes attack impact
 import subprocess
 import datetime
 
